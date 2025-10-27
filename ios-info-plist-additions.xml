@@ -1,0 +1,74 @@
+<!-- iOS Info.plist Additions for Authenti -->
+<!-- Add these entries to ios/App/App/Info.plist -->
+
+<!-- Camera Permission -->
+<key>NSCameraUsageDescription</key>
+<string>Authenti needs camera access to capture photos for profile verification and video verification.</string>
+
+<!-- Photo Library Permission -->
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Authenti needs access to your photo library to upload profile photos and verification images.</string>
+
+<key>NSPhotoLibraryAddUsageDescription</key>
+<string>Authenti needs permission to save photos to your library.</string>
+
+<!-- Location Permission -->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Authenti uses your location to show you nearby matches and improve your dating experience.</string>
+
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+<string>Authenti uses your location to show you nearby matches even when the app is in the background.</string>
+
+<!-- Face ID Permission -->
+<key>NSFaceIDUsageDescription</key>
+<string>Authenti uses Face ID to securely verify your identity and protect your account.</string>
+
+<!-- Microphone Permission (for video verification) -->
+<key>NSMicrophoneUsageDescription</key>
+<string>Authenti needs microphone access for video verification and video messages.</string>
+
+<!-- Contacts Permission (optional - for friend finding) -->
+<key>NSContactsUsageDescription</key>
+<string>Authenti can access your contacts to help you find friends who are also using the app.</string>
+
+<!-- Notifications -->
+<key>UIBackgroundModes</key>
+<array>
+    <string>remote-notification</string>
+</array>
+
+<!-- URL Schemes for Deep Linking -->
+<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>authenti</string>
+        </array>
+        <key>CFBundleURLName</key>
+        <string>com.authenti.app</string>
+    </dict>
+</array>
+
+<!-- Universal Links -->
+<key>com.apple.developer.associated-domains</key>
+<array>
+    <string>applinks:authenti.com</string>
+    <string>applinks:www.authenti.com</string>
+</array>
+
+<!-- Status Bar Style -->
+<key>UIStatusBarStyle</key>
+<string>UIStatusBarStyleLightContent</string>
+<key>UIViewControllerBasedStatusBarAppearance</key>
+<false/>
+
+<!-- Supported Interface Orientations -->
+<key>UISupportedInterfaceOrientations</key>
+<array>
+    <string>UIInterfaceOrientationPortrait</string>
+</array>
+
+<!-- Prevent Backup of Sensitive Data -->
+<key>ITSAppUsesNonExemptEncryption</key>
+<false/>
